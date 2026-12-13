@@ -19,6 +19,7 @@ def seed():
             StockItem(sku="SKU-500", name="Tea 250g", on_hand=90, lead_time_days=3, safety_stock=25, supplier="Anand Foods"),
         ]
         db.add_all(items)
+        db.flush()   # flush stock rows before sales so PostgreSQL foreign-key checks pass on commit
         rng = random.Random(21)
         base = {"SKU-100": 10, "SKU-200": 8, "SKU-300": 4, "SKU-400": 7, "SKU-500": 6}
         today = date.today()
