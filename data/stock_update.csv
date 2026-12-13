@@ -1,0 +1,4 @@
+sku,name,on_hand,lead_time_days,safety_stock,supplier
+SKU-500,Tea 250g,20,3,25,Anand Foods
+SKU-200,Ghee 1L,50,4,20,Anand Foods
+SKU-600,Sugar 1kg,35,4,15,Sharma Traders

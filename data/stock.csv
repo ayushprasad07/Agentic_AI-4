@@ -1,0 +1,6 @@
+sku,name,on_hand,lead_time_days,safety_stock,supplier
+SKU-100,Kaju 500g,120,5,30,Sharma Traders
+SKU-200,Ghee 1L,65,4,20,Anand Foods
+SKU-300,Diya pack,400,7,40,Seasonal Supplies
+SKU-400,Basmati rice 5kg,48,6,18,Sharma Traders
+SKU-500,Tea 250g,90,3,25,Anand Foods

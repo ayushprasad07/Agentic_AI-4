@@ -1,0 +1,15 @@
+date,sku,quantity,promotion
+2026-09-01,SKU-100,8,false
+2026-09-02,SKU-100,9,false
+2026-09-03,SKU-100,11,false
+2026-09-04,SKU-100,10,false
+2026-09-05,SKU-100,15,false
+2026-09-06,SKU-200,7,false
+2026-09-07,SKU-200,8,false
+2026-09-08,SKU-200,9,true
+2026-09-09,SKU-300,3,false
+2026-09-10,SKU-300,4,false
+2026-09-11,SKU-400,6,false
+2026-09-12,SKU-400,7,false
+2026-09-13,SKU-500,5,false
+2026-09-14,SKU-500,6,false
